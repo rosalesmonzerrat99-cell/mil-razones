@@ -1,0 +1,6 @@
+{
+  "name": "Mil razones",
+  "description": "Un rincón secreto interactivo lleno de amor, con un contador de tiempo juntos, razones para amarte, cartas secretas, playlist, cupones de sorpresas, y trivias románticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
